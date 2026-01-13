@@ -4,4 +4,4 @@ class K:
   def kougeki(self, enemy):
     print(self.name + enemy)
 g = K("敵")
-g.kougeki("gomi")
+g.kougeki("gok")
